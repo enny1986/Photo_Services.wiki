@@ -1,1 +1,1 @@
-`[https://bit.ly/formacionoracle](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fbit.ly%2Fformacionoracle&data=05%7C01%7Cfcorrea%40eafit.edu.co%7C47ff71c848e04cb3fb8108db1a92b5f5%7C99f7b55e9cbe467b8143919782918afb%7C0%7C0%7C638132990728906920%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C2000%7C%7C%7C&sdata=CVkFYDmUVJF1v7UpcXNl8c5Xe0TfMTwzORIZavitxAc%3D&reserved=0)`
+![ichicawa](https://i.postimg.cc/W44HWsSQ/Modelo-do-Diagrama-de-Ishikawa.png)
