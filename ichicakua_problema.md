@@ -1,0 +1,1 @@
+![problema](https://i.postimg.cc/W44HWsSQ/Modelo-do-Diagrama-de-Ishikawa.png)
