@@ -1,1 +1,1 @@
-![ichicawa](https://i.postimg.cc/W44HWsSQ/Modelo-do-Diagrama-de-Ishikawa.png)
+![ichiKawa](https://i.postimg.cc/Vs7BgX2L/20230301-104927.jpg)
