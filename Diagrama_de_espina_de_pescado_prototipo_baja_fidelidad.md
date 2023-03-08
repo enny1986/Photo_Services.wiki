@@ -1,1 +1,0 @@
-![ichiKawa](https://i.postimg.cc/Vs7BgX2L/20230301-104927.jpg)
